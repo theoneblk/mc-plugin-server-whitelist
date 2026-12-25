@@ -1,0 +1,14 @@
+name: WhitelistBypass
+version: "${version}"
+main: dev.example.whitelistbypass.WhitelistBypassPlugin
+api-version: "${apiVersion}"
+description: Allows players with whitelist.bypass to join a whitelisted server without being on the whitelist.
+author: Example
+
+softdepend:
+  - Vault
+
+permissions:
+  whitelist.bypass:
+    description: Allows joining a whitelisted server without being on the whitelist.
+    default: false
